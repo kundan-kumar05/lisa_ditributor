@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #12304A;
+  --color-navy-light: #1B4263;
+  --color-navy-dark: #0C2235;
+  --color-teal: #0D9488;
+  --color-teal-dark: #0F766E;
+  --color-teal-light: #14B8A6;
+  --color-surface: #F8FAFC;
+  --color-studio: #EEF2F6;
+  --color-mint: #D9F3EC;
+  --color-mint-soft: #ECF9F5;
+  --color-slate-body: #334155;
+  --color-slate-muted: #64748B;
+
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --shadow-card: 0 1px 2px rgba(18, 48, 74, 0.04), 0 8px 24px -12px rgba(18, 48, 74, 0.1);
+  --shadow-card-hover: 0 4px 10px rgba(18, 48, 74, 0.06), 0 20px 36px -14px rgba(18, 48, 74, 0.16);
+  --shadow-float: 0 14px 34px -10px rgba(18, 48, 74, 0.16), 0 2px 6px rgba(18, 48, 74, 0.05);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--color-slate-body);
+    background-color: var(--color-surface);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: var(--color-navy);
+    letter-spacing: -0.02em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-teal);
+    outline-offset: 2px;
+  }
+}
+
+.bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(18, 48, 74, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 48, 74, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-navy-grid {
+  background-image:
+    linear-gradient(to right, rgba(217, 243, 236, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 243, 236, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
